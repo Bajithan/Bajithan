@@ -1,5 +1,6 @@
+
 ## Hi there 👋
-I'm Bajithan Sivathasan, an IT undergraduate and aspiring IoT & <img width="882" height="1280" alt="6087159855186646782" src="https://github.com/user-attachments/assets/c1e20aa9-f2df-4d51-872b-c28ac265a580" />
+I'm Bajithan Sivathasan, an IT undergraduate and aspiring IoT & <img width="882" height="913" alt="60871598551866467821" src="https://github.com/user-attachments/assets/ca6a348d-76bd-48ca-9216-d9c9eb8a4590" />
 Embedded Systems Engineer.
 
 - 🌱 I’m currently learning advanced **PCB Design** and **Embedded Security**.
