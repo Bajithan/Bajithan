@@ -1,11 +1,11 @@
 ## Hi there 👋
-![6318845878784953587](https://github.com/user-attachments/assets/dbb7876d-4e1e-42da-8e61-bedd0f318b5e)
-I'm Bajithan Sivathasan, an IT undergraduate and aspiring IoT & Embedded Systems Engineer.
+I'm Bajithan Sivathasan, an IT undergraduate and aspiring IoT & <img width="882" height="1280" alt="6087159855186646782" src="https://github.com/user-attachments/assets/c1e20aa9-f2df-4d51-872b-c28ac265a580" />
+Embedded Systems Engineer.
 
 - 🌱 I’m currently learning advanced **PCB Design** and **Embedded Security**.
 - 👯 I’m looking to collaborate on **IoT open-source projects** or **Robotics**.
 - 💬 Ask me about **C/C++, Python**, or my experience in **Startup competitions**.
-- 📫 How to reach me: www.linkedin.com/in/bajithan-sivathasan-888551348
+- 📫 How to reach me: www.linkedin.com/in/bajithan-sivathasan/
 - ⚡ Fun fact: I built my own lab bench power supply for hardware testing!
 
 
